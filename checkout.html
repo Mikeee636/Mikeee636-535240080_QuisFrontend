@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout - Fishit Insurance</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body style="background-color: #f8f9fa;">
+
+    <header class="header">
+        <div class="container navbar">
+            <a href="index.html" class="logo">
+                <svg class="logo-icon" width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12 2L2 7V17L12 22L22 17V7L12 2Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M2 7L12 12L22 7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M12 12V22" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                Fishit Insurance
+            </a>
+            <nav class="nav-links" id="nav-links">
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="checkout-container">
+            <a href="javascript:history.back()" class="back-button">&larr; Kembali</a>
+
+            <h2>Konfirmasi Pembayaran</h2>
+            <div class="checkout-details">
+                <p>Produk: <strong id="checkout-produk"></strong></p>
+                <p>Total Premi: <strong id="checkout-premi"></strong></p>
+            </div>
+            
+            <p>Pilih Metode Pembayaran:</p>
+            <div class="payment-options" id="paymentOptions">
+                <div class="payment-option" data-method="OVO">OVO</div>
+                <div class="payment-option" data-method="GoPay">GoPay</div>
+                <div class="payment-option" data-method="Credit Card">Credit Card</div>
+                <div class="payment-option" data-method="Bank Transfer">Bank Transfer</div>
+            </div>
+            <small class="error-message" id="paymentError" style="display: none;"></small>
+
+            <button id="bayarBtn" class="cta-button">Bayar Sekarang</button>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2025 Marketplace Fishit Insurance. All Rights Reserved.</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/purchase.js"></script> 
+</body>
+</html>
+

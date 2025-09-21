@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beli Asuransi Kesehatan - Fishit Insurance</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page-background">
+
+    <header class="header">
+        <div class="container navbar">
+            <a href="index.html" class="logo">
+                <svg class="logo-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+                <span>Fishit Insurance</span>
+            </a>
+            <div class="nav-menu" id="nav-menu">
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="purchase-form-container">
+            <a href="javascript:history.back()" class="back-button">&larr; Kembali</a>
+
+            <h2>Formulir Pembelian Asuransi Kesehatan</h2>
+            <p>Silahkan lengkapi data diri Anda.</p>
+            <form id="purchaseKesehatanForm" novalidate>
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="kesehatan-nama">Nama Lengkap (sesuai KTP)</label>
+                        <input type="text" id="kesehatan-nama" required>
+                        <small class="error-message"></small>
+                    </div>
+                    <div class="form-group">
+                        <label for="kesehatan-lahir">Tanggal Lahir</label>
+                        <input type="date" id="kesehatan-lahir" required>
+                        <small class="error-message"></small>
+                    </div>
+                    <div class="form-group">
+                        <label for="kesehatan-pekerjaan">Pekerjaan</label>
+                        <input type="text" id="kesehatan-pekerjaan" required>
+                        <small class="error-message"></small>
+                    </div>
+                    <div class="form-group">
+                        <label for="kesehatan-rokok">Merokok?</label>
+                        <select id="kesehatan-rokok" required>
+                            <option value="">Pilih</option>
+                            <option value="1">Ya</option>
+                            <option value="0">Tidak</option>
+                        </select>
+                        <small class="error-message"></small>
+                    </div>
+                    <div class="form-group">
+                        <label for="kesehatan-hipertensi">Punya Riwayat Hipertensi?</label>
+                        <select id="kesehatan-hipertensi" required>
+                            <option value="">Pilih</option>
+                            <option value="1">Ya</option>
+                            <option value="0">Tidak</option>
+                        </select>
+                        <small class="error-message"></small>
+                    </div>
+                    <div class="form-group">
+                        <label for="kesehatan-diabetes">Punya Riwayat Diabetes?</label>
+                        <select id="kesehatan-diabetes" required>
+                            <option value="">Pilih</option>
+                            <option value="1">Ya</option>
+                            <option value="0">Tidak</option>
+                        </select>
+                        <small class="error-message"></small>
+                    </div>
+                </div>
+                <button type="submit" class="cta-button">Hitung Premi</button>
+            </form>
+            <div id="hasilPremi" class="premium-result" style="display: none;">
+                <h3>Estimasi Premi Tahunan Anda:</h3>
+                <p id="hargaPremi">-</p>
+                <button id="checkoutBtn" class="cta-button" style="display: none;">Lanjut ke Checkout</button>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2025 Marketplace Fishit Insurance. All Rights Reserved.</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/purchase.js"></script>
+</body>
+</html>
+

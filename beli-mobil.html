@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beli Asuransi Mobil - Fishit Insurance</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page-background">
+
+    <header class="header">
+        <div class="container navbar">
+            <a href="index.html" class="logo">
+                <svg class="logo-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+                <span>Fishit Insurance</span>
+            </a>
+            <div class="nav-menu" id="nav-menu">
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="purchase-form-container">
+            <a href="javascript:history.back()" class="back-button">&larr; Kembali</a>
+
+            <h2>Formulir Pembelian Asuransi Mobil</h2>
+            <p>Silahkan lengkapi data kendaraan Anda di bawah ini.</p>
+            <form id="purchaseMobilForm" novalidate>
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="mobil-merk">Merk Mobil</label>
+                        <input type="text" id="mobil-merk" required>
+                        <small class="error-message"></small>
+                    </div>
+                    <div class="form-group">
+                        <label for="mobil-jenis">Jenis Mobil</label>
+                        <input type="text" id="mobil-jenis" required>
+                        <small class="error-message"></small>
+                    </div>
+                    <div class="form-group">
+                        <label for="mobil-tahun">Tahun Pembuatan</label>
+                        <input type="number" id="mobil-tahun" placeholder="Contoh: 2022" required>
+                        <small class="error-message"></small>
+                    </div>
+                    <div class="form-group">
+                        <label for="mobil-harga">Harga Mobil (Rp)</label>
+                        <input type="number" id="mobil-harga" placeholder="Contoh: 250000000" required>
+                        <small class="error-message"></small>
+                    </div>
+                    <div class="form-group">
+                        <label for="mobil-plat">Nomor Plat Mobil</label>
+                        <input type="text" id="mobil-plat" required>
+                        <small class="error-message"></small>
+                    </div>
+                    <div class="form-group">
+                        <label for="mobil-mesin">Nomor Mesin</label>
+                        <input type="text" id="mobil-mesin" required>
+                        <small class="error-message"></small>
+                    </div>
+                    <div class="form-group">
+                        <label for="mobil-rangka">Nomor Rangka</label>
+                        <input type="text" id="mobil-rangka" required>
+                        <small class="error-message"></small>
+                    </div>
+                    <div class="form-group">
+                        <label for="mobil-pemilik">Nama Pemilik</label>
+                        <input type="text" id="mobil-pemilik" required>
+                        <small class="error-message"></small>
+                    </div>
+                </div>
+
+                <div class="form-group full-width">
+                    <label>Unggah Foto Kendaraan</label>
+                    <div class="file-upload-grid">
+                        <div class="file-upload-wrapper">
+                            <label for="foto-depan" class="file-upload-button">Pilih Foto Depan</label>
+                            <input type="file" id="foto-depan" class="file-upload-input" accept="image/*">
+                            <span class="file-name">Belum ada file dipilih</span>
+                        </div>
+                        <div class="file-upload-wrapper">
+                            <label for="foto-belakang" class="file-upload-button">Pilih Foto Belakang</label>
+                            <input type="file" id="foto-belakang" class="file-upload-input" accept="image/*">
+                            <span class="file-name">Belum ada file dipilih</span>
+                        </div>
+                        <div class="file-upload-wrapper">
+                            <label for="foto-kiri" class="file-upload-button">Pilih Foto Samping Kiri</label>
+                            <input type="file" id="foto-kiri" class="file-upload-input" accept="image/*">
+                            <span class="file-name">Belum ada file dipilih</span>
+                        </div>
+                        <div class="file-upload-wrapper">
+                            <label for="foto-kanan" class="file-upload-button">Pilih Foto Samping Kanan</label>
+                            <input type="file" id="foto-kanan" class="file-upload-input" accept="image/*">
+                            <span class="file-name">Belum ada file dipilih</span>
+                        </div>
+                        <div class="file-upload-wrapper">
+                            <label for="foto-dashboard" class="file-upload-button">Pilih Foto Dashboard</label>
+                            <input type="file" id="foto-dashboard" class="file-upload-input" accept="image/*">
+                            <span class="file-name">Belum ada file dipilih</span>
+                        </div>
+                        <div class="file-upload-wrapper">
+                            <label for="foto-mesin" class="file-upload-button">Pilih Foto Mesin</label>
+                            <input type="file" id="foto-mesin" class="file-upload-input" accept="image/*">
+                            <span class="file-name">Belum ada file dipilih</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <button type="submit" class="cta-button">Hitung Premi</button>
+            </form>
+            <div id="hasilPremi" class="premium-result" style="display: none;">
+                <h3>Estimasi Premi Tahunan Anda:</h3>
+                <p id="hargaPremi">-</p>
+                <button id="checkoutBtn" class="cta-button" style="display: none;">Lanjut ke Checkout</button>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2025 Marketplace Fishit Insurance. All Rights Reserved.</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/purchase.js"></script>
+</body>
+</html>
+
